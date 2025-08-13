@@ -1,0 +1,14 @@
+Enter Name: murugan
+Enter Phone: 8940727949
+Enter Email: muruganps689@gmail.com
+Enter Address: 2/218,kamarajar street,vanganur
+
+Enter Name: livin
+Enter Phone: 7904535371
+Enter Email: livinkumar@thestackly.com
+Enter Address: no.2,chinna thirupathi,salem
+
+Enter Name: dhinesh
+Enter Phone: 9092114727
+Enter Email: dhinesh@thestackly.com
+Enter Address: no.3,chinna thirupathi,salem
